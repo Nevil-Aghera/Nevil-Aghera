@@ -1,6 +1,6 @@
 # 💫 About Me:
 I am a passionate and driven fresher with a strong foundation in Data Science, AI/ML, and web technologies. Skilled in <br>Python, SQL, Excel, and Power BI, I enjoy transforming raw data into meaningful insights. I am eager to apply my technical <br>knowledge and build a career in the field of Artificial Intelligence and Data Science.
-
+ 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nevil__1411) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nevilkumar-aghera-11062439a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nevilaghera1411@gmail.com) 
